@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>league-vods</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #202020; color: #f0f0f0; font: 16px/1.6 "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 56px 24px; }
+  h1 { font-size: 28px; margin: 0 0 8px; }
+  p, li { color: #d0d0d0; }
+  .muted { color: #a0a0a0; }
+  a { color: #8ab4f8; }
+  .card { background: #2d2d2d; border: 1px solid #484848; border-radius: 8px; padding: 20px 24px; margin: 24px 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>league-vods</h1>
+  <p class="muted">A personal tool, not a public service.</p>
+  <div class="card">
+    <p>league-vods runs on its owner's own Windows PC. After a League of Legends game ends, it takes the
+    recording made on that PC, adds chapter timestamps for the game's big moments (objectives, teamfights,
+    multikills), and uploads the video to the owner's own YouTube channel through the YouTube Data API.</p>
+    <p>It asks Google for one permission only: uploading videos to the signed-in YouTube channel
+    (<code>youtube.upload</code>). It cannot read, change or delete anything else in the account.</p>
+  </div>
+  <p><a href="privacy.html">Privacy policy</a></p>
+</main>
+</body>
+</html>
